@@ -13788,5 +13788,162 @@
     "source": "user",
     "addedBy": "Telegram",
     "addedAt": "2026-11-27"
+  },
+  {
+    "id": "fos",
+    "el": "το φως",
+    "ru": "свет, огни",
+    "pos": "noun",
+    "tags": [
+      "город"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "skoylariki",
+    "el": "το σκουλαρίκι",
+    "ru": "серьга",
+    "pos": "noun",
+    "tags": [
+      "одежда"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "grammi",
+    "el": "η γραμμή",
+    "ru": "линия (маршрут)",
+    "pos": "noun",
+    "tags": [
+      "транспорт"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "axiotheato",
+    "el": "το αξιοθέατο",
+    "ru": "достопримечательность",
+    "pos": "noun",
+    "tags": [
+      "путешествия",
+      "город"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "mnimeio",
+    "el": "το μνημείο",
+    "ru": "памятник",
+    "pos": "noun",
+    "tags": [
+      "город",
+      "путешествия"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "diadromi",
+    "el": "η διαδρομή",
+    "ru": "маршрут",
+    "pos": "noun",
+    "tags": [
+      "путешествия",
+      "транспорт"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "paradosiakos",
+    "el": "παραδοσιακός",
+    "ru": "традиционный",
+    "pos": "adj",
+    "tags": [],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "dromaki",
+    "el": "το δρομάκι",
+    "ru": "улочка",
+    "pos": "noun",
+    "tags": [
+      "город"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "stenos",
+    "el": "στενός",
+    "ru": "узкий",
+    "pos": "adj",
+    "tags": [],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "ktirio",
+    "el": "το κτίριο",
+    "ru": "здание",
+    "pos": "noun",
+    "tags": [
+      "город"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "katapliktikos",
+    "el": "καταπληκτικός",
+    "ru": "удивительный",
+    "pos": "adj",
+    "tags": [
+      "чувства"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "afetiria",
+    "el": "η αφετηρία",
+    "ru": "отправная точка",
+    "pos": "noun",
+    "tags": [
+      "транспорт",
+      "путешествия"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
+  },
+  {
+    "id": "meiomenos",
+    "el": "μειωμένος",
+    "ru": "льготный (билет), сниженный",
+    "pos": "adj",
+    "tags": [
+      "транспорт",
+      "деньги"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-01"
   }
 ]

@@ -13945,5 +13945,113 @@
     "source": "user",
     "addedBy": "Telegram",
     "addedAt": "2026-12-01"
+  },
+  {
+    "id": "terma",
+    "el": "το τέρμα",
+    "ru": "цель, конечная остановка",
+    "pos": "noun",
+    "tags": [
+      "транспорт"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "epistrofi",
+    "el": "η επιστροφή",
+    "ru": "возвращение",
+    "pos": "noun",
+    "tags": [
+      "путешествия"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "ptisi",
+    "el": "η πτήση",
+    "ru": "полёт",
+    "pos": "noun",
+    "tags": [
+      "путешествия",
+      "транспорт"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "kathysterisi",
+    "el": "η καθυστέρηση",
+    "ru": "задержка",
+    "pos": "noun",
+    "tags": [
+      "транспорт"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "aeroporikos",
+    "el": "αεροπορικός",
+    "ru": "авиа-, авиационный",
+    "pos": "adj",
+    "tags": [
+      "транспорт",
+      "путешествия"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "filenada",
+    "el": "η φιλενάδα",
+    "ru": "девушка, подруга",
+    "pos": "noun",
+    "tags": [
+      "отношения"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "molis",
+    "el": "μόλις",
+    "ru": "только, только что",
+    "pos": "adv",
+    "tags": [
+      "время"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "christianiki-thriskeia",
+    "el": "η χριστιανική θρησκεία",
+    "ru": "христианская религия",
+    "pos": "phrase",
+    "tags": [],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "kerma",
+    "el": "το κέρμα",
+    "ru": "монета",
+    "pos": "noun",
+    "tags": [
+      "деньги"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-08"
   }
 ]

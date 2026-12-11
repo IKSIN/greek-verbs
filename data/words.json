@@ -14053,5 +14053,98 @@
     "source": "user",
     "addedBy": "Telegram",
     "addedAt": "2026-12-08"
+  },
+  {
+    "id": "zeygari",
+    "el": "το ζευγάρι",
+    "ru": "пара",
+    "pos": "noun",
+    "tags": [
+      "люди"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "ilikiomenos",
+    "el": "ηλικιωμένος",
+    "ru": "пожилой",
+    "pos": "adj",
+    "tags": [
+      "люди"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "epeidi",
+    "el": "επειδή",
+    "ru": "потому что",
+    "pos": "adv",
+    "tags": [],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "monoklinos",
+    "el": "μονόκλινος",
+    "ru": "одноместный (номер), односпальный",
+    "pos": "adj",
+    "tags": [
+      "путешествия"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "diklinos",
+    "el": "δίκλινος",
+    "ru": "двухместный (номер)",
+    "pos": "adj",
+    "tags": [
+      "путешествия"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "piatsa",
+    "el": "η πιάτσα",
+    "ru": "место для встреч, стоянка такси",
+    "pos": "noun",
+    "tags": [
+      "город",
+      "транспорт"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "diadikasia",
+    "el": "η διαδικασία",
+    "ru": "процедура",
+    "pos": "noun",
+    "tags": [],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "kratisi",
+    "el": "η κράτηση",
+    "ru": "бронирование",
+    "pos": "noun",
+    "tags": [
+      "путешествия"
+    ],
+    "source": "user",
+    "addedBy": "Telegram",
+    "addedAt": "2026-12-11"
   }
 ]
